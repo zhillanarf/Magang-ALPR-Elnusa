@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['plat']
+
+roboflow:
+  workspace: license-plate-recognition-b08hq
+  project: plat-cctv
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/license-plate-recognition-b08hq/plat-cctv/dataset/3
